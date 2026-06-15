@@ -1,4 +1,11 @@
-## Hi there 👋
+## My name is Adrian
+
+I am a passionate Robotics and Digital Systems Engineering student.
+Although I focus on robotics, I really like learning all kind of stuff.
+
+Feel free to check all of my repositories and takr inspiration from them if something is useful to you.
+
+
 
 <!--
 **Adrian-103/Adrian-103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
